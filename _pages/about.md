@@ -60,7 +60,7 @@ I received my Ph.D. degree in Computer Science and Engineering from [Zhejiang Un
 # Openings
 
 **My group is actively recruiting for the following positions**:
-- ~~**Ph.D. Students (Fall 2027)**
+- **Ph.D. Students (Fall 2027)**
 <!-- - **Master Students (Fall 2026)** -->
 - **Research Internships**, open to undergraduate/master/doctoral students, and individuals on a gap year.
 <!-- - **Research Assistants** -->
