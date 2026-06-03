@@ -60,8 +60,8 @@ I received my Ph.D. degree in Computer Science and Engineering from [Zhejiang Un
 # Openings
 
 **My group is actively recruiting for the following positions**:
-- ~~**Ph.D. Students (Fall 2026)**~~ (Positions Filled)
-- **Master Students (Fall 2026)**
+- ~~**Ph.D. Students (Fall 2027)**
+<!-- - **Master Students (Fall 2026)** -->
 - **Research Internships**, open to undergraduate/master/doctoral students, and individuals on a gap year.
 <!-- - **Research Assistants** -->
 
@@ -75,7 +75,7 @@ My research interests primarily lie in the intersection of AI and scientific dom
 
 - **AI for Science Basic Research**: (1) Efficient machine learning algorithms for scientific problems; (2) Universal approaches for modeling and computing complex systems (e.g., physical, biological, or engineering systems) that generalize across diverse domains; (3) Design of autonomous agent systems to enable automated scientific discovery.
 
-- **AI for Science Applications**: Developing AI methods to solve computational challenges in energy systems, embodied intelligence, healthcare and other domains.
+- **AI for Science Applications**: Developing AI methods to solve computational challenges in energy systems, healthcare and other domains.
 
 # News
 - 2025/10 We release a new benchmark [BuildArena](https://build-arena.github.io/), where LLMs are instructed to build 3D rockets, cars and bridges in a physical simulator. 
@@ -94,7 +94,7 @@ My research interests primarily lie in the intersection of AI and scientific dom
 <img src="https://raw.githubusercontent.com/LongWeiZJU/longweizju.github.io/master/images/buildAnera.gif" alt="buildAnera thumbnail" style="float: left; margin-right: 25px; width: 250px; height: auto; margin-bottom: 35px;">  
 **BuildArena: A Physics-Aligned Interactive Benchmark of LLMs for Engineering Construction**  
 Tian Xia, Tianrun Gao, Wenhao Deng, **Long Wei**, Xiaowei Qian, Yixian Jiang, Chenglei Yu, Tailin Wu  
-Preprint. [[Project Page](https://build-arena.github.io/#benchmark)][[PDF](https://arxiv.org/abs/2510.16559)][[Code](https://github.com/AI4Science-WestlakeU/BuildArena)]
+ICML 2026. [[Project Page](https://build-arena.github.io/#benchmark)][[PDF](https://arxiv.org/abs/2510.16559)][[Code](https://github.com/AI4Science-WestlakeU/BuildArena)]
 <div style="clear: both;"></div>
 
 <img src="https://raw.githubusercontent.com/LongWeiZJU/longweizju.github.io/master/images/fluidzero-thumbnail.png" alt="FluidZero thumbnail" style="float: left; margin-right: 25px; width: 250px; height: auto; margin-bottom: 35px;">  
