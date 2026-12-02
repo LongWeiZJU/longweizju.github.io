@@ -59,25 +59,24 @@ I received my Ph.D. degree in Computer Science and Engineering from [Zhejiang Un
 
 # Openings
 
-**My group is actively recruiting for the following positions**:
-- **Ph.D. Students (Fall 2027)**
+**My group is actively recruiting for Ph.D. Students (Fall 2027) and still has open positions**. If you already hold or will receive a master’s degree in Computer Science by summer 2027, and have a strong motivation for exploring interdisciplinary research at the intersection of AI and science, as outlined in the following Research Interests section, please do not hesitate to contact me!
 <!-- - **Master Students (Fall 2026)** -->
-- **Research Internships**, open to undergraduate/master/doctoral students, and individuals on a gap year.
-<!-- - **Research Assistants** -->
+<!-- - **Research Internships**, open to undergraduate/master/doctoral students, and individuals on a gap year.
+- **Research Assistants** -->
 
-If you have a strong motivation for exploring interdisciplinary research at the intersection of AI and science, as outlined in the following Research Interests section, please do not hesitate to contact me. 
 
-My **email address**: weilong AT fudan.edu.cn.
+My **email address**: weilong @ fudan.edu.cn.
 
 # Research Interests
 
 My research interests primarily lie in the intersection of AI and scientific domains. My long-term objective is to develop intelligent systems that match the problem-solving capabilities of human scientists and engineers, achieving breakthroughs in key challenges across science and engineering. Currently, I focus on the following directions:
 
-- **AI for Science Basic Research**: (1) Efficient machine learning algorithms for scientific problems; (2) Universal approaches for modeling and computing complex systems (e.g., physical, biological, or engineering systems) that generalize across diverse domains; (3) Design of autonomous agent systems to enable automated scientific discovery.
+- **AI for Science Basic Research**: (1) Efficient machine learning algorithms for scientific problems; (2) Effecitve approaches for modeling and computing complex systems (e.g., physical and engineering systems) that generalize across diverse domains; (3) Design of autonomous agent systems to enable automated scientific discovery.
 
-- **AI for Science Applications**: Developing AI methods to solve computational challenges in energy systems, healthcare and other domains.
+- **AI for Science Applications**: Developing AI methods to solve computational challenges in fusion energy systems and other domains.
 
 # News
+- 2026/09 Our work [*High-Fidelity Boltzmann Sampling via Physical Prior Lifted Continuous GFlowNets*](https://openreview.net/forum?id=GmYzBqp2bI#discussion) is accepted by NeurIPS 2026 as a poster paper. 
 - 2025/10 We release a new benchmark [BuildArena](https://build-arena.github.io/), where LLMs are instructed to build 3D rockets, cars and bridges in a physical simulator. 
 - 2025/04 Our ICLR 2025 paper [*Wavelet Diffusion Neural Operator*](https://openreview.net/forum?id=FQhDIGuaJ4) is featured by [集智俱乐部](https://mp.weixin.qq.com/s/s7jVimP2lQdGlOn1q7DkHg).  
 - 2025/03 Our ICLR 2025 paper [*CL-DiffPhyCon*](https://openreview.net/forum?id=PiHGrTTnvb) is nominated for the Outstanding Youth Paper Award at the China Embodied AI Conference (CEAI 2025). Thanks to all collaborators!
@@ -90,6 +89,12 @@ My research interests primarily lie in the intersection of AI and scientific dom
 
 # Publications/Preprints 
 <!-- # [[Full list](https://scholar.google.com/citations?user=GU42ydUAAAAJ&hl=en)] -->
+
+<img src="https://raw.githubusercontent.com/LongWeiZJU/longweizju.github.io/master/images/PPL.png" alt="FluidZero thumbnail" style="float: left; margin-right: 25px; width: 250px; height: auto; margin-bottom: 35px;">  
+**High-Fidelity Boltzmann Sampling via Physical Prior Lifted Continuous GFlowNets**  
+Xizhi Tian, Wenhao Deng, Haojia Hui, Hang Chen, Long Wei
+NeurIPS 2026.
+<div style="clear: both;"></div>
 
 <img src="https://raw.githubusercontent.com/LongWeiZJU/longweizju.github.io/master/images/buildAnera.gif" alt="buildAnera thumbnail" style="float: left; margin-right: 25px; width: 250px; height: auto; margin-bottom: 35px;">  
 **BuildArena: A Physics-Aligned Interactive Benchmark of LLMs for Engineering Construction**  
