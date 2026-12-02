@@ -88,7 +88,7 @@ My research interests primarily lie in the intersection of AI and scientific dom
 
 <img src="https://raw.githubusercontent.com/LongWeiZJU/longweizju.github.io/master/images/PPL.png" alt="FluidZero thumbnail" style="float: left; margin-right: 25px; width: 250px; height: auto; margin-bottom: 35px;">  
 **High-Fidelity Boltzmann Sampling via Physical Prior Lifted Continuous GFlowNets**  
-Xizhi Tian, Wenhao Deng, Haojia Hui, Hang Chen, Long Wei  
+Xizhi Tian, Wenhao Deng, Haojia Hui, Hang Chen, **Long Wei**  
 NeurIPS 2026. [[PDF](https://openreview.net/pdf?id=GmYzBqp2bI)]
 <div style="clear: both;"></div>
 
