@@ -60,10 +60,6 @@ I received my Ph.D. degree in Computer Science and Engineering from [Zhejiang Un
 # Openings
 
 **My group is actively recruiting for Ph.D. Students (Fall 2027) and still has open positions**. If you already hold or will receive a master’s degree in Computer Science by summer 2027, and have a strong motivation for exploring interdisciplinary research at the intersection of AI and science, as outlined in the following Research Interests section, please do not hesitate to contact me!
-<!-- - **Master Students (Fall 2026)** -->
-<!-- - **Research Internships**, open to undergraduate/master/doctoral students, and individuals on a gap year.
-- **Research Assistants** -->
-
 
 My **email address**: weilong @ fudan.edu.cn.
 
@@ -92,8 +88,8 @@ My research interests primarily lie in the intersection of AI and scientific dom
 
 <img src="https://raw.githubusercontent.com/LongWeiZJU/longweizju.github.io/master/images/PPL.png" alt="FluidZero thumbnail" style="float: left; margin-right: 25px; width: 250px; height: auto; margin-bottom: 35px;">  
 **High-Fidelity Boltzmann Sampling via Physical Prior Lifted Continuous GFlowNets**  
-Xizhi Tian, Wenhao Deng, Haojia Hui, Hang Chen, Long Wei
-NeurIPS 2026.
+Xizhi Tian, Wenhao Deng, Haojia Hui, Hang Chen, Long Wei  
+NeurIPS 2026. [[PDF](https://openreview.net/pdf?id=GmYzBqp2bI)]
 <div style="clear: both;"></div>
 
 <img src="https://raw.githubusercontent.com/LongWeiZJU/longweizju.github.io/master/images/buildAnera.gif" alt="buildAnera thumbnail" style="float: left; margin-right: 25px; width: 250px; height: auto; margin-bottom: 35px;">  
